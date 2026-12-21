@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ask AI private documents
+*.pdf
+uploads/
+.env.*
+!.env.example
+.vercel/
