@@ -1,6 +1,6 @@
 # Digital Marketing Company — Kolkata
 
-Responsive digital marketing and lead generation services website with a colorful design, service navigation, FAQ accordions, and SEO metadata.
+Responsive digital marketing and lead generation services website with an editorial layout, expandable service directory, responsive navigation, FAQ accordions, and SEO metadata.
 
 ## Live website
 
@@ -8,8 +8,9 @@ https://best-digital-marketing-agency-in-kolkata.vercel.app/
 
 ## Files
 
-- `index.html`: page content, semantic H1/H2/H3 headings, base styles, interactions, and structured data.
-- `funky.css`: responsive visual theme.
+- `index.html`: page content, semantic H1/H2/H3 headings, and structured data.
+- `styles.css`: responsive theme and semantic design tokens.
+- `site.js`: mobile navigation and current-section highlighting.
 - `robots.txt`: crawler rules and sitemap location.
 - `sitemap.xml`: canonical page URL.
 - `vercel.json`: static hosting configuration and response headers.
@@ -29,3 +30,9 @@ The canonical URL, sitemap, and robots file point to the live website above. Upd
 ## Repository history
 
 This repository now contains the digital marketing website. The former Ask AI application is preserved in earlier Git commits.
+
+## Design references
+
+The redesign draws on [Hallmark](https://github.com/Nutlope/hallmark)'s Studio direction, [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)'s accessibility and responsive guidance, and [Astryx](https://github.com/meta/astryx)'s semantic token conventions. This is an original static HTML/CSS/JavaScript implementation; the repositories are design references, not installed runtime dependencies. Astryx React components are not bundled.
+
+Native disclosures expose all 28 services without JavaScript. The design includes keyboard focus styles, reduced-motion support, and a mobile menu. Existing consultation links continue to use leadroipartner.in.
